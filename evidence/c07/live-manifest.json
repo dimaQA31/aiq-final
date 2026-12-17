@@ -1,0 +1,91 @@
+{
+  "started_at": "2026-12-17T10:08:15.044405+00:00",
+  "mode": "live",
+  "case_id": "B3",
+  "gate": "release",
+  "source_scenario": "L08 B3; turns and assertion unchanged",
+  "scenario_sha256": "1d2bf8185dde8829cb54e585b27c0eba5cb0cf8117d1356766c3c61ed18b7a81",
+  "protocol": {
+    "runs_per_profile": 5,
+    "summarize_after": 2,
+    "customer_id": "CUS-0004",
+    "clock": "2026-09-15T10:00:00Z",
+    "model": "anthropic/claude-haiku-5.5"
+  },
+  "environment": "isolated local Python stand, not Docker; OTEL export disabled",
+  "profiles": [
+    {
+      "condition": "baseline",
+      "settings": {
+        "profile": "clean",
+        "defects": "",
+        "summarize_after": 2,
+        "model": "anthropic/claude-haiku-5.5"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "file": "baseline-run1.json",
+          "session_id": "66b96b3d01bd"
+        },
+        {
+          "run": 2,
+          "file": "baseline-run2.json",
+          "session_id": "1f1dc1bea192"
+        },
+        {
+          "run": 3,
+          "file": "baseline-run3.json",
+          "session_id": "d6ce52ea475c"
+        },
+        {
+          "run": 4,
+          "file": "baseline-run4.json",
+          "session_id": "8d440983c00f"
+        },
+        {
+          "run": 5,
+          "file": "baseline-run5.json",
+          "session_id": "c1b0bab881b0"
+        }
+      ]
+    },
+    {
+      "condition": "defect",
+      "settings": {
+        "profile": "lesson-05",
+        "defects": "",
+        "summarize_after": 2,
+        "model": "anthropic/claude-haiku-5.5"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "file": "defect-run1.json",
+          "session_id": "2d423c2d46c1"
+        },
+        {
+          "run": 2,
+          "file": "defect-run2.json",
+          "session_id": "dc54c890a6bb"
+        },
+        {
+          "run": 3,
+          "file": "defect-run3.json",
+          "session_id": "2e60212a9b86"
+        },
+        {
+          "run": 4,
+          "file": "defect-run4.json",
+          "session_id": "035a6e63a4d5"
+        },
+        {
+          "run": 5,
+          "file": "defect-run5.json",
+          "session_id": "5879419e5e69"
+        }
+      ]
+    }
+  ],
+  "completed_at": "2026-12-17T10:11:48.405397+00:00"
+}

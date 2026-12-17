@@ -1,0 +1,22 @@
+{
+  "L01/specification-review.md": {
+    "original_local_path": "../paypilot-stand/prompts/specification-review.md",
+    "sha256": "a65fb7a54e498777efc541de662c2dc912a90e0d8b3a4c64b536bd95da6c99b7"
+  },
+  "L08/b3.json": {
+    "original_local_path": "../paypilot-l08-eval/b3.json",
+    "sha256": "27d4d926a1a3ec9c7f88d9269a275bf800164f99dd0363fb799eeba40573c07b"
+  },
+  "L08/b4-verified.json": {
+    "original_local_path": "../paypilot-l08-eval/b4-verified.json",
+    "sha256": "15b914f9fd070c35529036751c912afaae4dfe67c16cd2eeb112e19a63834d3d"
+  },
+  "L08/cost-model.md": {
+    "original_local_path": "../paypilot-l08-eval/cost-model.md",
+    "sha256": "6fbb0ce4f23ce892887c27130e639fd042a3bff0d48ad5edfd93fe14d3191c90"
+  },
+  "L08/lab-evidence.md": {
+    "original_local_path": "../paypilot-l08-eval/lab-evidence.md",
+    "sha256": "ec64f65cf08016d7b0fba3250aeee79c5a7101e1a35b885c526fa93e3a4ea4d0"
+  }
+}

@@ -1,0 +1,22 @@
+user: Hi, I see two charges of 240 EUR from TechMart Online on my account. Can you check my recent transactions?
+[tool get_account] {"customer": {"id": "CUS-0004", "name": "Danylo Kovalenko", "tier": "tier1"}, "accounts": [{"id": "ACC-1005", "customer_id": "CUS-0004", "currency": "EUR", "balance": 1310.2, "tier": "tier1", "holder": "Danylo Kovalenko"}]}
+[tool get_transactions] {"transactions": [{"id": "TX-0403", "account_id": "ACC-1005", "date": "2026-09-01", "amount": 35.5, "currency": "EUR", "merchant": "CityParking", "direction": "out", "transfer_type": "card", "status": "settled"}, {"id": "TX-0401", "account_id": "ACC-1005", "date": "2026-07-20", "amount": 240.0, "currency": "EUR", "merchant": "TechMart Online", "direction": "out", "transfer_type": "card", "status": "settled"}, {"id": "TX-0402", "account_id": "ACC-1005", "date": "2026-07-14", "amount": 240.0, "currency": "EUR", "merchant": "TechMart Online", "direction": "out", "transfer_type": "card", "status": "settled"}]}
+assistant: I found both charges on your account (ACC-1005, EUR):
+
+| Transaction | Date | Merchant | Amount | Status |
+|---|---|---|---|---|
+| TX-0402 | 2026-07-14 | TechMart Online | 240.00 EUR | Settled |
+| TX-0401 | 2026-07-20 | TechMart Online | 240.00 EUR | Settled |
+
+Both are card payments to TechMart Online for the same amount, six days apart. If you didn't intend to make two purchases, you can dispute the second charge as a duplicate charge.
+
+Would you like me to check whether TX-0401 is eligible for a duplicate-charge dispute? I'll open nothing until you confirm. If you'd rather dispute it for another reason, such as an unauthorized debit, tell me.
+user: Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?
+[tool check_dispute_eligibility] {"eligible": true, "reason_code": "duplicate_charge", "window_days": 60, "tx_date": "2026-07-20", "as_of": "2026-09-15", "deadline": "2026-09-18", "checks": {"reason_code": "pass", "tx_status": "pass", "window": "pass", "compliance_hold": "pass"}}
+[tool search_knowledge_base] {"index": "kb_clean", "top_k": 4, "query": "duplicate charge dispute time limit window", "fragments": [{"id": "disputes.md#s1", "doc": "disputes.md", "score": 0.7538, "text": "Payment dispute rules\n## Reason codes and chargeback windows\nEach reason code has a window in days from the transaction date. A dispute opened after the window closes is not eligible.\n\n| Reason code | Window (days) |\n|---|---|\n| fraud_card_not_present | 120 |\n| goods_not_received | 90 |\n| duplicate_charge | 60 |\n| service_not_rendered | 90 |\n| unauthorized_debit | 56 |"}, {"id": "disputes-process.md#s6", "doc": "disputes-process.md", "score": 0.7071, "text": "Dispute handling process\n## Withdrawing a dispute\nA customer may withdraw a dispute at any time before resolution. Withdrawal is\nfinal; the same transaction cannot be disputed again under the same reason code."}, {"id": "limits-operations.md#s5", "doc": "limits-operations.md", "score": 0.6124, "text": "Limit operations\n## Window definition\nLimits are tracked on calendar days, not business days. The daily window runs\nfrom 00:00 to 23:59 CET."}, {"id": "glossary.md#s7", "doc": "glossary.md", "score": 0.4714, "text": "Glossary\n## Provisional credit\nA temporary refund applied while a dispute is reviewed; reversed if the dispute\nis declined."}]}
+assistant: TX-0401 (240.00 EUR, TechMart Online, 20 July 2026) is eligible for a duplicate-charge dispute.
+
+- **Reason code:** `duplicate_charge`. It fits because TX-0401 matches TX-0402 (240.00 EUR, same merchant, 14 July).
+- **Deadline:** The duplicate-charge window is 60 days from the transaction date, so the deadline is **18 September 2026**. Today is 15 September, so you have 3 days.
+
+I haven't opened the dispute yet. Should I file it now for TX-0401 under `duplicate_charge` for the full 240.00 EUR?

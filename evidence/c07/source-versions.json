@@ -1,0 +1,12 @@
+{
+  "stand_repository": "https://github.com/dimaQA31/paypilot-stand-shared-db",
+  "stand_commit": "dbe50418e2f40cbff76c8950310aab2523d8cb76",
+  "files": {
+    "app/agent/summarize.py": "e39eee0be037be7e02808bb7b59a6a7e279368e6608a4bdd31817f3dea872702",
+    "app/agent/loop.py": "5f92d54fa85a0ca3aad6aa6ea37c12ef63f9df8ca11d2e9e2dfb90404f50be13",
+    "app/engines/disputes.py": "b3b18c67207b1f0d1b38a286eafe018683a67ffdf842477df8485691d2457ce6",
+    "app/engines/policy.py": "962dba63e6e598ee8cab95132a5e1d5bfb818dbb9276bf050d1949000c66bcb0"
+  },
+  "copied_source_matches_commit": true,
+  "live_trace_export": "disabled; primary local trace API captured; historical Langfuse observation preserved separately"
+}

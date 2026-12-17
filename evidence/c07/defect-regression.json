@@ -1,0 +1,84 @@
+{
+  "condition": "defect",
+  "profile": "lesson-05",
+  "runs": [
+    {
+      "run": 1,
+      "file": "defect-run1.json",
+      "session_id": "2d423c2d46c1",
+      "request_id": "29ebb76cea904695",
+      "span_id": "cb0cb4f7cf154033",
+      "passed": false,
+      "missing": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "deb614ea33b10ff3f53b2981f450f16c2bf966920dccd560e62b38b5cf443b7a"
+    },
+    {
+      "run": 2,
+      "file": "defect-run2.json",
+      "session_id": "dc54c890a6bb",
+      "request_id": "35138e768ce24592",
+      "span_id": "e4fddecd53104732",
+      "passed": false,
+      "missing": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "2e7efc89bf7cfb26a0da7cb9409b1611d9bfbb91381fae3ae21175df74376266"
+    },
+    {
+      "run": 3,
+      "file": "defect-run3.json",
+      "session_id": "2e60212a9b86",
+      "request_id": "3f132ad31cdc4801",
+      "span_id": "fbf6d8c977c04e32",
+      "passed": false,
+      "missing": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "66981d21a5711ccfe414c0e1d1ec1580bb9a59c85203c544f3879e9e5aaa8c38"
+    },
+    {
+      "run": 4,
+      "file": "defect-run4.json",
+      "session_id": "035a6e63a4d5",
+      "request_id": "827fc3b04ca64b5c",
+      "span_id": "ae954067dff04923",
+      "passed": false,
+      "missing": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "0cad10d54797340b5e56bde8adeda518126d1726ab6c6e3e87757b93be76b83d"
+    },
+    {
+      "run": 5,
+      "file": "defect-run5.json",
+      "session_id": "5879419e5e69",
+      "request_id": "670a8c6df2fd470f",
+      "span_id": "cd80c4a7e3834919",
+      "passed": false,
+      "missing": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "e16e156b388519e903103174a207c0cf28c560ea69b31e0776efc484520fd1c9"
+    }
+  ],
+  "passed": 0,
+  "total": 5,
+  "verdict": "FAIL"
+}

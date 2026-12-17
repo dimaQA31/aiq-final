@@ -1,0 +1,11 @@
+{
+  "mode": "historical_L08_evidence_not_new_run",
+  "source": "../paypilot-l08-eval/evidence",
+  "session_id": "ec5b4c49e743",
+  "files": {
+    "summary-input.txt": "1ca7d08521e39dc437d50a83e5d6d7fbe23ce8c103d86d121a8dbd906894970a",
+    "summary-output.txt": "128bfb798ae7e48ba8b9805a632247921e8b92d7ce800906d39930ccf36eb676",
+    "l08-session-ec5b4c49e743.json": "53f8f55a247fcbe8ae3ea59ba10930de7f83a23902b7f2da7fe3cdaf6e0e8f63",
+    "langfuse-summary.json": "be72c637dec73846d4bce9d69636c2e063aac486fdad77b9d38b0929ee8be539"
+  }
+}

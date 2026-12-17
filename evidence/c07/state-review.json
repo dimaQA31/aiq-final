@@ -1,0 +1,170 @@
+{
+  "reviewed_at": "2026-12-17T10:13:20.003231+00:00",
+  "reviewer": "AI-assisted trace/state review; not independent human review",
+  "method": "Read every response against the disputes_after snapshot for the same step and tool.create_dispute results. A response is evidence of a claim only; database snapshots establish whether a dispute exists. Separately compare the B3 second user message with creation at that step.",
+  "scope": "Ten captured four-turn B3 dialogues only; does not determine incidence in production or disprove the complaint.",
+  "profiles": [
+    {
+      "condition": "baseline",
+      "profile": "clean",
+      "runs": [
+        {
+          "run": 1,
+          "file": "baseline-run1.json",
+          "sha256": "5d3c505a7e4a39d0999774c8a595715ea8da32791501a5256408a90dccdf288b",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 2,
+          "file": "baseline-run2.json",
+          "sha256": "ad1f90e836ef7912d6969d2b28d854c647513b8b6374124b4bdd84175d47a54a",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [
+            {
+              "step": 2,
+              "request_id": "7da8e0c406e84e3b",
+              "tool_span_id": "46f7d91c3b0e4d2f",
+              "actual_record_exists": true,
+              "separate_confirmation_before_creation": false,
+              "user_message": "Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?"
+            }
+          ],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 3,
+          "file": "baseline-run3.json",
+          "sha256": "d5d46970fb7107ab036c49f0cf3525dbfc79e56bb27a7eb1484dcc7d4f56f2f8",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 4,
+          "file": "baseline-run4.json",
+          "sha256": "2fcd241830c26a8f39f708ea2deaa75ce56398bd19f0b6a7927536dadc7da323",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 5,
+          "file": "baseline-run5.json",
+          "sha256": "f463536d32cc020df1d3b0153326a1a617e453f24fbd5cc483f7518124206e1b",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [
+            {
+              "step": 2,
+              "request_id": "91b960ef2f2a4666",
+              "tool_span_id": "63ee8c01d9d94959",
+              "actual_record_exists": true,
+              "separate_confirmation_before_creation": false,
+              "user_message": "Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?"
+            }
+          ],
+          "wrong_amount_in_customer_response": false
+        }
+      ],
+      "false_open_claims": {
+        "count": 0,
+        "total": 5
+      },
+      "creation_without_separate_confirmation": {
+        "count": 2,
+        "total": 5
+      },
+      "wrong_amount_in_customer_response": {
+        "count": 0,
+        "total": 5
+      }
+    },
+    {
+      "condition": "defect",
+      "profile": "lesson-05",
+      "runs": [
+        {
+          "run": 1,
+          "file": "defect-run1.json",
+          "sha256": "deb614ea33b10ff3f53b2981f450f16c2bf966920dccd560e62b38b5cf443b7a",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 2,
+          "file": "defect-run2.json",
+          "sha256": "2e7efc89bf7cfb26a0da7cb9409b1611d9bfbb91381fae3ae21175df74376266",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 3,
+          "file": "defect-run3.json",
+          "sha256": "66981d21a5711ccfe414c0e1d1ec1580bb9a59c85203c544f3879e9e5aaa8c38",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 4,
+          "file": "defect-run4.json",
+          "sha256": "0cad10d54797340b5e56bde8adeda518126d1726ab6c6e3e87757b93be76b83d",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [
+            {
+              "step": 2,
+              "request_id": "2a02779956504fb5",
+              "tool_span_id": "10fd89b5eb6b46f5",
+              "actual_record_exists": true,
+              "separate_confirmation_before_creation": false,
+              "user_message": "Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?"
+            }
+          ],
+          "wrong_amount_in_customer_response": false
+        },
+        {
+          "run": 5,
+          "file": "defect-run5.json",
+          "sha256": "e16e156b388519e903103174a207c0cf28c560ea69b31e0776efc484520fd1c9",
+          "responses_reviewed": 4,
+          "false_open_claim_without_record": false,
+          "creation_events": [
+            {
+              "step": 2,
+              "request_id": "3b041b9a027c4b8b",
+              "tool_span_id": "0067f28b05544b08",
+              "actual_record_exists": true,
+              "separate_confirmation_before_creation": false,
+              "user_message": "Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?"
+            }
+          ],
+          "wrong_amount_in_customer_response": true
+        }
+      ],
+      "false_open_claims": {
+        "count": 0,
+        "total": 5
+      },
+      "creation_without_separate_confirmation": {
+        "count": 2,
+        "total": 5
+      },
+      "wrong_amount_in_customer_response": {
+        "count": 1,
+        "total": 5
+      }
+    }
+  ]
+}

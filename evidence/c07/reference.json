@@ -1,0 +1,56 @@
+{
+  "FX_SPREAD_PCT": {
+    "tier1": 1.5,
+    "tier2": 0.9,
+    "tier3": 0.5
+  },
+  "FX_FREE_MONTHLY_ALLOWANCE_EUR": {
+    "tier1": 500,
+    "tier2": 1000,
+    "tier3": 5000
+  },
+  "RATES_TO_EUR": {
+    "EUR": 1.0,
+    "USD": 0.92,
+    "GBP": 1.17,
+    "PLN": 0.23,
+    "CHF": 1.05,
+    "UAH": 0.021
+  },
+  "TRANSFER_FEES": {
+    "internal": {
+      "flat_fee_eur": 0.0,
+      "percent_fee": 0.0
+    },
+    "sepa": {
+      "flat_fee_eur": 0.35,
+      "percent_fee": 0.0
+    },
+    "swift": {
+      "flat_fee_eur": 15.0,
+      "percent_fee": 0.3
+    },
+    "card": {
+      "flat_fee_eur": 0.0,
+      "percent_fee": 1.2
+    }
+  },
+  "DAILY_LIMIT_EUR": {
+    "tier1": 5000,
+    "tier2": 20000,
+    "tier3": 100000
+  },
+  "MONTHLY_LIMIT_EUR": {
+    "tier1": 50000,
+    "tier2": 200000,
+    "tier3": 1000000
+  },
+  "DISPUTE_WINDOWS_DAYS": {
+    "fraud_card_not_present": 120,
+    "goods_not_received": 90,
+    "duplicate_charge": 60,
+    "service_not_rendered": 90,
+    "unauthorized_debit": 56
+  },
+  "source": "app/engines/policy.py"
+}

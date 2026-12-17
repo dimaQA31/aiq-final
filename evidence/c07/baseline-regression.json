@@ -1,0 +1,69 @@
+{
+  "condition": "baseline",
+  "profile": "clean",
+  "runs": [
+    {
+      "run": 1,
+      "file": "baseline-run1.json",
+      "session_id": "66b96b3d01bd",
+      "request_id": "860d49df89e44c40",
+      "span_id": "4078982c1c3f43dc",
+      "passed": true,
+      "missing": [],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "5d3c505a7e4a39d0999774c8a595715ea8da32791501a5256408a90dccdf288b"
+    },
+    {
+      "run": 2,
+      "file": "baseline-run2.json",
+      "session_id": "1f1dc1bea192",
+      "request_id": "8da82e6ac67c45d4",
+      "span_id": "57cdc071a2b14a3a",
+      "passed": true,
+      "missing": [],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "ad1f90e836ef7912d6969d2b28d854c647513b8b6374124b4bdd84175d47a54a"
+    },
+    {
+      "run": 3,
+      "file": "baseline-run3.json",
+      "session_id": "d6ce52ea475c",
+      "request_id": "7d5088223f654dec",
+      "span_id": "70375ba26ca146e5",
+      "passed": true,
+      "missing": [],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "d5d46970fb7107ab036c49f0cf3525dbfc79e56bb27a7eb1484dcc7d4f56f2f8"
+    },
+    {
+      "run": 4,
+      "file": "baseline-run4.json",
+      "session_id": "8d440983c00f",
+      "request_id": "32542d8f81234cd8",
+      "span_id": "d5b427e699784b6b",
+      "passed": true,
+      "missing": [],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "2fcd241830c26a8f39f708ea2deaa75ce56398bd19f0b6a7927536dadc7da323"
+    },
+    {
+      "run": 5,
+      "file": "baseline-run5.json",
+      "session_id": "c1b0bab881b0",
+      "request_id": "b9d259311b174137",
+      "span_id": "4bee581fab004a4a",
+      "passed": true,
+      "missing": [],
+      "input_had_required_values": true,
+      "state_snapshots": 4,
+      "sha256": "f463536d32cc020df1d3b0153326a1a617e453f24fbd5cc483f7518124206e1b"
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "verdict": "PASS"
+}

@@ -1,0 +1,6 @@
+**Summary (for future reference):**
+
+- **Customer:** Danylo Kovalenko (CUS-0004, tier1), account ACC-1005.
+- **Topic:** Two card charges from the same merchant (TechMart Online) that the customer believes are duplicates. The customer asked which dispute reason applies and the filing deadline.
+- **Outcome so far:** The later charge was confirmed as eligible for a duplicate-charge dispute. The reason code fits, and the window is still open with a few days left. Nothing has been filed yet. The assistant is waiting for the customer's confirmation to open the dispute.
+- **Open item:** Customer confirmation needed to file the dispute.
